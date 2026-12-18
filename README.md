@@ -30,6 +30,10 @@ This is a modified Pico Loader, not an official LNH-team release. To undo, put b
 the two files from the [official release](https://github.com/LNH-team/pico-loader/releases).
 The code is on the `guide-overlay` branch.
 
+If this saved you time, you can support my work:
+
+[<img src="https://storage.ko-fi.com/cdn/kofi2.png?v=6" alt="Buy Me a Coffee at ko-fi.com" height="36">](https://ko-fi.com/H2H81I6YY1)
+
 ---
 
 # Pico Loader
